@@ -1,15 +1,25 @@
-# SF Unicorn
+# Addition Calculator
 
-SF Unicorn is a new project under active development.
+A small Rust command-line calculator that does one thing: adds two integers.
 
-## Getting started
+## Run it
 
-The project structure, prerequisites, and setup instructions will be documented as the implementation takes shape.
+Pass exactly two signed 64-bit integers:
 
-## Contributing
+```sh
+cargo run -- 12 30
+```
 
-Before contributing, open an issue or start a discussion to align on the proposed change. Keep pull requests focused and include tests and documentation when the project supports them.
+The result is printed to standard output:
 
-## Project status
+```text
+42
+```
 
-This repository is in its initial setup phase.
+Invalid input, the wrong number of arguments, and integer overflow produce an error and a non-zero exit code.
+
+## Test it
+
+```sh
+cargo test
+```
